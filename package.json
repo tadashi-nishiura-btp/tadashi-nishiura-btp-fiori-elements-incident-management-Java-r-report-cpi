@@ -1,0 +1,10 @@
+{
+  "name": "bookshop-cds",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4.0",
+    "@sap/cds": "^9.9.1",
+    "@sap/cds-dk": "^9.9.2"
+  },
+  "dependencies": {}
+}
