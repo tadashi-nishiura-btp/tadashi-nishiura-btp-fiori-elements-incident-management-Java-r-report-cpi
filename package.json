@@ -6,5 +6,8 @@
     "@sap/cds": "^9.9.1",
     "@sap/cds-dk": "^9.9.2"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "sapux": [
+    "app/project1"
+  ]
 }
