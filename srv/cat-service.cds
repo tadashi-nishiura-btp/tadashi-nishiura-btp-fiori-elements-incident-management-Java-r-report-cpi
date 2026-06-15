@@ -1,6 +1,6 @@
 using scp.cloud from '../db/data-model';
 
-service IncidentService {
+service IncidentService @(requires:'admin'){
 
     @odata.draft.enabled
     entity Incidents               as projection on cloud.Incidents;
