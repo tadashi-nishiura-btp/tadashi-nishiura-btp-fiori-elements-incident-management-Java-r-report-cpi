@@ -7,19 +7,6 @@
     "@sap/cds-dk": "^9.9.2"
   },
   "dependencies": {},
-  "cds": {
-    "requires": {
-      "auth": {
-        "kind": "basic",
-        "users": {
-          "username": {
-            "password": "password",
-            "roles": ["admin"]
-          }
-        }
-      }
-    }
-  },
   "sapux": [
     "app/project1"
   ]

@@ -11,7 +11,7 @@ import cds.gen.catalogservice.Books;
 
 class CatalogServiceHandlerTest {
 
-	private CatalogServiceHandler handler = new CatalogServiceHandler();
+	private IncidentServiceHandler handler = new IncidentServiceHandler();
 	private Books book = Books.create();
 
 	@BeforeEach
